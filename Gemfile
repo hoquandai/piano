@@ -65,7 +65,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "railsui", "~> 3.4"
+gem "railsui", "~> 3.6"
 gem "rubyzip", "~> 3.7"
 
 gem "pdf-reader", "~> 2.16"
